@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-10",
+  "timestamp": "2026-12-10T11:11:20.795501+00:00",
+  "run_id": "f008e773-2a23-49d3-848a-5ed7bc5d66df",
+  "agent": "The-Courteous-Wolf-Lynn",
+  "state": "active",
+  "message": "Lynn 정상 작동 — 오늘 briefing 생성 완료",
+  "details": {
+    "briefings": [
+      "/home/runner/work/mulberry_memory_bank/mulberry_memory_bank/daily_hunts/2026-12-10-briefing.md"
+    ]
+  },
+  "scripts": {
+    "arxiv_hunter": "0",
+    "risk_logger": "0",
+    "memory_writer": "0",
+    "burnout_monitor": "0",
+    "relay": "0"
+  },
+  "pending_posts_count": 0,
+  "generated_by": "lynn_heartbeat.py (Kbin 처방 v1, 2026-05-17)"
+}
